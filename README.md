@@ -87,10 +87,10 @@ tail -F /var/log/httpd/domains/*.log | awk '$9==500'
 tail -F /var/log/httpd/domains/*.log
 ```
 
-## Live Access Log (HotelsForGays)
+## Live Access Log (xyz.com)
 
 ``` bash
-tail -f /var/log/httpd/domains/hotelsforgays.com.log
+tail -f /var/log/httpd/domains/xyz.com.log
 ```
 
 ## Today's Errors
